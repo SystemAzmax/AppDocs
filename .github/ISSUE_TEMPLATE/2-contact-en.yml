@@ -10,7 +10,9 @@ body:
     attributes:
       label: App
       options:
+        - KaruPhoto
         - StepsMaker
+        - webDeza
     validations:
       required: true
   - type: dropdown

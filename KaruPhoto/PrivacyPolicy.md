@@ -1,0 +1,103 @@
+# かるフォト プライバシーポリシー / KaruPhoto Privacy Policy
+
+[日本語](#日本語) | [English](#english)
+
+## 日本語
+
+制定日: 2026 年 12 月 13 日
+
+SystemAzmax（以下「開発者」）は、Windows 用アプリ「かるフォト」（英語名: KaruPhoto。以下「本アプリ」）における
+利用者の情報の取り扱いについて、次のとおり定めます。
+
+### 収集する情報
+
+本アプリは、利用者の個人情報を収集しません。
+本アプリには、利用者の情報や写真を、開発者や第三者に送信する機能はありません。写真の処理は、すべて利用者の PC の中で行います。
+広告の表示や、利用状況の収集（アクセス解析など）も行いません。
+
+### PC に保存する情報
+
+本アプリは、動作に必要な次の情報を、利用者の PC の中に保存します。
+これらが開発者に送信されることはありません。
+
+- 設定（書き出しの設定、保存先のフォルダー、プリセット、テーマ、表示の言語など）
+- 動作の記録（ログ）。本アプリと Windows のバージョン、表示の言語、書き出した枚数と設定、うまく書き出せなかった写真や飛ばした写真のファイルの場所（Windows のユーザー名を含むことがあります）と理由、エラーの内容が記録されます。写真の中身と、写真に含まれる情報（撮影した場所など）の値は記録しません
+
+Microsoft Store からインストールした場合、これらの情報は、本アプリをアンインストールすると削除されます。
+
+本アプリは、利用者が追加した写真を読み込むだけで、変更・上書きしません。
+
+### 利用者が書き出す写真
+
+本アプリで書き出した写真は、利用者が選んだ場所に保存されます。開発者に送信されることはありません。アンインストールしても削除されません。
+書き出した写真に、撮影した場所などの情報を残すかどうかは、利用者が本アプリの設定で選べます（はじめの設定では、撮影した場所の情報を消します）。
+
+### 購入の確認
+
+本アプリは、有料の機能（かるフォト Pro）の購入と、その状態を確かめるために、Windows の Microsoft Store の機能を使います。
+購入と確認は Microsoft Store が行い、本アプリが開発者のサーバーと通信することはありません。
+
+### Microsoft の製品が扱う情報
+
+Windows や Microsoft Store など、Microsoft の製品やサービスが扱う情報は、
+[Microsoft のプライバシーに関する声明](https://privacy.microsoft.com/privacystatement) に従って取り扱われます。
+
+### このプライバシーポリシーの変更
+
+このプライバシーポリシーを変更する場合は、このページで公開します。
+
+### お問い合わせ
+
+本アプリやこのプライバシーポリシーについてのお問い合わせは、
+[GitHub Issues](https://github.com/SystemAzmax/AppDocs/issues) でお受けします。
+
+---
+
+## English
+
+Effective date: December 13, 2026
+
+This privacy policy describes how SystemAzmax (the "developer") handles user information
+in KaruPhoto (Japanese name: かるフォト; the "app"), an app for Windows.
+
+### Information We Collect
+
+The app does not collect personal information.
+The app has no feature that sends user information or photos to the developer or any third party. All photo processing happens on your PC.
+The app does not show ads or collect usage data (such as analytics).
+
+### Information Stored on Your PC
+
+The app stores the following information on your PC so that it can work.
+This information is never sent to the developer.
+
+- Settings, such as export settings, the output folder, presets, the theme, and the display language
+- Activity logs. A log records the versions of the app and Windows, the display language, the number of photos exported and the settings used, the file locations of photos that could not be exported or were skipped (which may contain your Windows user name) and the reasons, and error details. It never records the contents of photos or the values of information in photos (such as where they were taken)
+
+If you installed the app from the Microsoft Store, this information is deleted when you uninstall the app.
+
+The app only reads the photos you add. It never changes or overwrites them.
+
+### Photos You Export
+
+Photos you export with the app are saved to the location you choose. They are never sent to the developer, and they are not deleted when you uninstall the app.
+You can choose in the app's settings whether to keep information such as where photos were taken in exported photos (by default, location information is removed).
+
+### Purchase Checks
+
+The app uses the Microsoft Store features of Windows to purchase the paid features (KaruPhoto Pro) and to check the purchase.
+The Microsoft Store performs the purchase and the check, and the app does not communicate with any server of the developer.
+
+### Information Handled by Microsoft Products
+
+Information handled by Microsoft products and services, such as Windows and the Microsoft Store,
+is handled in accordance with the [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement).
+
+### Changes to This Privacy Policy
+
+If we change this privacy policy, we will publish the changes on this page.
+
+### Contact
+
+For questions about the app or this privacy policy, please use
+[GitHub Issues](https://github.com/SystemAzmax/AppDocs/issues).

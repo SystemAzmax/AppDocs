@@ -10,7 +10,9 @@ body:
     attributes:
       label: アプリ
       options:
+        - かるフォト（KaruPhoto）
         - 手順書メーカー（StepsMaker）
+        - webDeza
     validations:
       required: true
   - type: dropdown
