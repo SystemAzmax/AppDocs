@@ -179,6 +179,10 @@ Some apps don't tell Windows the names of their buttons. Edit the **Description*
 
 Right after a screen with a password box changes, a blur might appear where the box used to be. Select the blur, and then select **Delete annotation**.
 
+### "Some password boxes might not have been checked" appears
+
+When many windows are visible or an app responds slowly, StepsMaker might not be able to check every password box. Review the images in your steps. If a password is visible, hide it with **Blur** or **Mosaic**.
+
 ### I closed the app without saving
 
 The next time you start the app, **You have an unsaved guide** appears. Select **Open** to continue editing, or **Delete** if you don't need it.
@@ -187,6 +191,7 @@ The next time you start the app, **You have an unsaved guide** appears. Select *
 
 If the message says "It was created with a newer version of StepsMaker.", update the app from the Microsoft Store.
 If it says "The file isn't a StepsMaker guide, or it's damaged.", copy the original file again.
+If it says "The guide is open in another window", edit it in the window that comes to the front, or close that window and open the file again. A guide can't be open in two windows.
 
 ### I bought Pro but can't use its features
 
