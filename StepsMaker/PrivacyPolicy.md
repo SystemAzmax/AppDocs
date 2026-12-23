@@ -21,7 +21,7 @@ SystemAzmax（以下「開発者」）は、Windows 用アプリ「手順書メ�
 
 - 操作したときの画面の画像
 - 操作したボタンや入力欄などの名前と種類、ウィンドウのタイトル、アプリの名前
-- 押したショートカット キーと、操作した日時
+- 押したキーの名前（ショートカット キー、Enter、Tab、矢印など。文字を打つキーは除きます）と、操作した日時
 
 次の内容は記録しません。
 
@@ -30,6 +30,7 @@ SystemAzmax（以下「開発者」）は、Windows 用アプリ「手順書メ�
 
 画像に写っているパスワード欄には自動でぼかしを入れますが、見つけられないことがあります。
 ぼかしや切り取りをした場合も、手順書のファイル（.stepsmk）には、もとの画像が残ります。
+説明文を書き換えた場合も、手順書のファイルには、操作したボタンやウィンドウの名前が残ります。
 手順書をほかの人に渡す前に、内容を確かめてください。
 
 ### PC に保存する情報
@@ -97,7 +98,7 @@ and records the following to create a step-by-step guide:
 
 - Screenshots taken when you do something
 - The names and types of the buttons, text boxes, and other controls you use, window titles, and app names
-- The shortcut keys you press, and the date and time of each action
+- The names of the keys you press (shortcut keys, Enter, Tab, arrow keys, and so on, but not the keys you use to type text), and the date and time of each action
 
 The app does not record the following:
 
@@ -106,6 +107,7 @@ The app does not record the following:
 
 Password boxes in screenshots are blurred automatically, but some may be missed.
 Even if you blur or crop an image, the guide file (.stepsmk) still contains the original image.
+It also keeps the names of the buttons and windows you used, even if you edit the descriptions.
 Check the contents before you share a guide with anyone.
 
 ### Information Stored on Your PC

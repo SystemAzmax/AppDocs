@@ -99,6 +99,17 @@ You can select what you added to move it, change its size or color, or remove it
 | **Blur**, **Mosaic** | Hide something you don't want to show. The free version allows one blur or mosaic per step |
 | **Crop** | Drag to choose the part to keep. Use **Remove crop** to bring back the whole image (Pro) |
 
+You can also use the keyboard. Press Tab to move to the image, and then use these keys.
+
+| Key | Action |
+| --- | --- |
+| Page Down / Page Up | Selects annotations, automatic blurs, and the highlight one by one |
+| Arrow keys | Move the selected item. Hold Shift to move it 10 pixels at a time |
+| Ctrl+arrow keys | Resize the selected item |
+| Delete | Removes the selected item |
+| Enter | Adds an annotation at the center of the image with the current tool |
+| Esc | Clears the selection |
+
 ### Exporting
 
 | Format | Description |
@@ -159,6 +170,7 @@ Screenshots show everything that was on the screen. Check the image of every ste
 - **Text you type** is not included in the descriptions, but it does appear in screenshots. Also look out for names, email addresses, and notifications.
 - **Password boxes** are blurred automatically, but they can't be found in some apps. Use **Blur** or **Mosaic** to hide any that were missed. Automatic blurs don't count toward the one blur per step in the free version.
 - **The guide file (.stepsmk) still contains the original images.** Anyone who opens it can see what is under a blur or mosaic, and what you cropped out. Share an exported file instead. Exported files don't contain the hidden parts.
+- **The guide file (.stepsmk) also keeps the names of the buttons and windows you used,** even if you edit the descriptions. A window name can include things like the name of the file you had open.
 
 ## 4. Troubleshooting
 
@@ -186,6 +198,10 @@ When many windows are visible or an app responds slowly, StepsMaker might not be
 ### I closed the app without saving
 
 The next time you start the app, **You have an unsaved guide** appears. Select **Open** to continue editing, or **Delete** if you don't need it.
+
+### "The image in step N can't be read" appears when I export
+
+The image in that step is damaged or too large. Delete the step, or replace it by adding a step with another image, and then export again.
 
 ### I can't open a guide file
 
