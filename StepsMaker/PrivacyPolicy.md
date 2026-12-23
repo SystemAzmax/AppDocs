@@ -49,6 +49,17 @@ SystemAzmax（以下「開発者」）は、Windows 用アプリ「手順書メ�
 手順書のファイル（.stepsmk）と、書き出したファイル（画像、HTML、Excel、Word、PDF）は、利用者が選んだ場所に保存されます。
 開発者に送信されることはありません。本アプリをアンインストールしても、削除されません。
 
+### 情報の使い方と、利用者ができること
+
+記録した内容は、手順書を作って書き出すためだけに使います。
+
+- 記録は、利用者が始めたときだけ行います。いつでも一時停止と停止ができます。
+- 記録した内容は、編集画面で確かめて、直したり、手順ごと削除したりできます。
+- 手順書を保存する場所と、だれに渡すかは、利用者が決めます。
+
+本アプリが保存するファイルは、暗号化されません。
+ほかの人に見られて困る内容を含む手順書は、保存する場所と渡す相手に気を付けてください。
+
 ### Microsoft の製品が扱う情報
 
 「手順書メーカー Pro」の購入は、Microsoft Store で行われます。開発者が、支払いに使う情報を受け取ることはありません。
@@ -113,6 +124,17 @@ This information is deleted when you uninstall the app.
 
 Guide files (.stepsmk) and exported files (images, HTML, Excel, Word, and PDF) are saved to the location you choose.
 They are never sent to the developer. They are not deleted when you uninstall the app.
+
+### How Information Is Used and Your Choices
+
+What the app records is used only to create and export step-by-step guides.
+
+- Recording happens only when you start it. You can pause or stop it at any time.
+- You can review what was recorded in the editor, change it, or delete entire steps.
+- You decide where guides are saved and who you share them with.
+
+Files saved by the app are not encrypted.
+If a guide contains anything you do not want others to see, be careful where you save it and who you share it with.
 
 ### Information Handled by Microsoft Products
 
