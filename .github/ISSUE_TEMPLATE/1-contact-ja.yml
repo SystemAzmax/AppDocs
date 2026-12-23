@@ -1,0 +1,37 @@
+name: お問い合わせ（日本語）
+description: 不具合の報告、要望、質問
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **ここに書いた内容は、だれでも見られます。** 個人情報や、個人情報の写った画像とファイルは載せないでください。
+  - type: dropdown
+    id: app
+    attributes:
+      label: アプリ
+      options:
+        - 手順書メーカー（StepsMaker）
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 種類
+      options:
+        - 不具合の報告
+        - 要望
+        - 質問
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 内容
+      description: 不具合の場合は、何をしたときに、どうなったかを書いてください。
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: アプリのバージョン
+      description: 「このアプリについて」で確かめられます。分からなければ空のままでかまいません。

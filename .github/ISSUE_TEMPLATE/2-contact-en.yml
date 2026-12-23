@@ -1,0 +1,37 @@
+name: Contact (English)
+description: Report a problem, make a request, or ask a question
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Anyone can see what you write here.** Don't include personal information, or files and images that show it.
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options:
+        - StepsMaker
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options:
+        - Problem
+        - Request
+        - Question
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: For a problem, describe what you did and what happened.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: You can find it in "About this app". Leave this blank if you are not sure.
