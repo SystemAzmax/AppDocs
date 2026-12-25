@@ -42,6 +42,8 @@ The first time you start it, **What StepsMaker records** appears. Read it, and t
 | **Add a note** | Adds text to the **Note** of the last step. Recording is paused while you type. Press Ctrl+Enter to add it, or Esc to cancel |
 | **Stop** | Ends the recording and returns to the StepsMaker window |
 
+A keyboard icon appears when **Include what you type in descriptions** is turned on in Settings (version 1.1.0 and later).
+
 Drag the left edge to move the toolbar out of the way.
 
 While you use other apps, you can also use hotkeys. You can change them in Settings.
@@ -57,10 +59,24 @@ While you use other apps, you can also use hotkeys. You can change them in Setti
 | Action | What is recorded |
 | --- | --- |
 | Click, right-click, double-click | The screen at the moment you click. The control you clicked is marked with a red box |
-| Typing | Text you type in one go becomes one step, with a screenshot taken after you finish. What you typed is not included in the description |
+| Typing | Text you type in one go becomes one step, with a screenshot taken after you finish. What you typed is not included in the description. In version 1.1.0 and later, you can turn on a setting to include it |
 | Shortcut keys, Enter, Tab, and so on | The screen when you press the key, and the name of the key |
 
-Scrolling is not recorded. To include the screen after scrolling, use **Capture now**.
+By default, scrolling is not recorded. To include the screen after scrolling, use **Capture now**.
+In version 1.1.0 and later, if you turn on **Record scrolling** in Settings, the screen after you scroll with the mouse wheel becomes one step. Scrolling with a touchpad might not be recorded.
+
+#### Include what you type in descriptions (version 1.1.0 and later)
+
+If you turn on **Include what you type in descriptions** in Settings, the contents of the box you type in are added to the description, such as *Enter "Yamada" in the "Name" box.* This includes any text that was already in the box.
+
+- In the following cases, the contents are not included, and the description looks like *Type text in the "Name" box.*
+  - Password boxes and read-only boxes
+  - Places that aren't single-line text boxes, such as the body of a Word document or an Excel cell
+  - Contents with line breaks, or longer than 100 characters
+  - Apps that don't tell Windows what is in the box
+  - When you press Enter right after typing, for example in an address bar (it is included in some cases)
+- **Regenerate description** brings back the description without what you typed.
+- Credit card numbers and PINs can't be told apart from ordinary text. Turn this off or pause recording before you type them.
 
 ### Capture area
 
@@ -135,6 +151,8 @@ Select the gear button or press Ctrl+, to open Settings. You can't open it while
 | --- | --- |
 | **Theme** | Choose **Use Windows setting** (default), **Light**, or **Dark** |
 | **Display language** | Choose **Use Windows setting** (default), 日本語, or English. The language changes after you restart the app |
+| **Record scrolling** | When this is on, the screen after you scroll becomes a step. Off by default (version 1.1.0 and later) |
+| **Include what you type in descriptions** | When this is on, the contents of the boxes you type in are added to the descriptions. Off by default, and the app asks you to confirm when you turn it on (version 1.1.0 and later) |
 | **Hotkeys** | Select a box and press the keys you want. **Restore defaults** brings back the original keys |
 | **What StepsMaker records** | Shows the explanation from the first start again |
 
@@ -167,7 +185,7 @@ To buy it, select a feature marked with a lock, or select **StepsMaker Pro** fro
 
 Screenshots show everything that was on the screen. Check the image of every step before you export.
 
-- **Text you type** is not included in the descriptions, but it does appear in screenshots. Also look out for names, email addresses, and notifications.
+- **Text you type** is not included in the descriptions by default, but it does appear in screenshots. If you recorded with **Include what you type in descriptions** turned on, check the descriptions too. Also look out for names, email addresses, and notifications.
 - **Password boxes** are blurred automatically, but they can't be found in some apps. Use **Blur** or **Mosaic** to hide any that were missed. Automatic blurs don't count toward the one blur per step in the free version.
 - **The guide file (.stepsmk) still contains the original images.** Anyone who opens it can see what is under a blur or mosaic, and what you cropped out. Share an exported file instead. Exported files don't contain the hidden parts.
 - **The guide file (.stepsmk) also keeps the names of the buttons and windows you used,** even if you edit the descriptions. A window name can include things like the name of the file you had open.
@@ -186,6 +204,10 @@ Another app or another StepsMaker window is using the same keys. Choose differen
 ### The description doesn't include the name of the button
 
 Some apps don't tell Windows the names of their buttons. Edit the **Description** yourself.
+
+In version 1.1.0 and later, if you select a step where the name of the control you clicked is unknown, **Suggest a name** appears under **Control** on the right. It reads the text near where you clicked from the image and shows suggestions. Choose the right one to add it to the description. Text can be misread, so check the result. The image is never sent outside your PC.
+
+If "No language for reading text is installed on this PC" appears, open Windows Settings, go to **Time & language** > **Language & region**, and add the language you want to read.
 
 ### A blur appears where it isn't needed
 
