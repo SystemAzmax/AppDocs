@@ -4,7 +4,8 @@
 
 ## 日本語
 
-制定日: 2026 年 12 月 23 日
+制定日: 2026 年 12 月 23 日  
+改定日: 2026 年 12 月 25 日
 
 SystemAzmax（以下「開発者」）は、Windows 用アプリ「手順書メーカー」（英語名: StepsMaker、以下「本アプリ」）における
 利用者の情報の取り扱いについて、次のとおり定めます。
@@ -25,8 +26,17 @@ SystemAzmax（以下「開発者」）は、Windows 用アプリ「手順書メ�
 
 次の内容は記録しません。
 
-- 入力した文字の内容（文字としては記録しませんが、画面に表示された文字は画像に写ります）
+- 入力した文字の内容（文字としては記録しませんが、画面に表示された文字は画像に写ります。バージョン 1.1.0 以降で設定をオンにしたときは、下の「入力した内容を説明文に入れる設定」のとおりです）
 - 記録していない間と、一時停止している間の操作
+
+#### 入力した内容を説明文に入れる設定
+
+バージョン 1.1.0 以降では、設定の「入力した内容を説明文に入れる」をオンにすると、記録中に文字を打った入力欄の内容（もとから入っていた文字を含みます）を読み取り、手順の説明文に文字として入れます。
+この設定は、はじめはオフです。オンにするときに確認の画面を出し、いつでもオフに戻せます。
+パスワード欄の内容は読み取りませんが、アプリによってはパスワード欄だと見分けられないことがあります。クレジット カードの番号や暗証番号などは、ふつうの入力欄と見分けられません。
+読み取った内容は説明文だけに残り、説明文から消せば、文字としては残りません（画面の画像には写っています）。
+
+#### 手順書を渡す前に
 
 画像に写っているパスワード欄には自動でぼかしを入れますが、見つけられないことがあります。
 ぼかしや切り取りをした場合も、手順書のファイル（.stepsmk）には、もとの画像が残ります。
@@ -80,7 +90,8 @@ Windows や Microsoft Store など、Microsoft の製品やサービスが扱う
 
 ## English
 
-Effective date: December 23, 2026
+Effective date: December 23, 2026  
+Last updated: December 25, 2026
 
 This privacy policy describes how SystemAzmax (the "developer") handles user information
 in StepsMaker (Japanese name: 手順書メーカー; the "app"), an app for Windows.
@@ -102,8 +113,18 @@ and records the following to create a step-by-step guide:
 
 The app does not record the following:
 
-- The text you type (it is not saved as text, but text shown on the screen can appear in screenshots)
+- The text you type (it is not saved as text, but text shown on the screen can appear in screenshots; for the optional setting in version 1.1.0 and later, see "Including What You Type in Descriptions" below)
 - Anything you do while you are not recording or while recording is paused
+
+#### Including What You Type in Descriptions
+
+In version 1.1.0 and later, if you turn on "Include what you type in descriptions" in Settings, the app reads the contents of the text boxes you type in while recording,
+including any text that was already there, and adds them to the step descriptions as text.
+This setting is off by default. The app asks you to confirm when you turn it on, and you can turn it off at any time.
+The app does not read password boxes, but some apps do not identify them as password boxes. Credit card numbers, PINs, and similar information cannot be told apart from ordinary text.
+The contents are kept only in the descriptions. If you remove them from a description, they are no longer saved as text, but they still appear in the screenshots.
+
+#### Before You Share a Guide
 
 Password boxes in screenshots are blurred automatically, but some may be missed.
 Even if you blur or crop an image, the guide file (.stepsmk) still contains the original image.
