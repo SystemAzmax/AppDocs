@@ -91,7 +91,7 @@ Save frequently used settings with a name, and apply them just by choosing them.
 
 ### Format and quality
 
-- In **Output format**, choose Same as original, JPEG, PNG, or WebP (Pro). With Same as original, HEIC photos are exported as JPEG.
+- In **Output format**, choose Same as original, JPEG, PNG, or WebP (Pro). With Same as original, HEIC photos are exported as JPEG. In the free version, WebP photos are also exported as JPEG.
 - **Quality** ranges from 1 to 100 (JPEG and WebP; the default is 85). Lower values make smaller files that look rougher.
 - When you enter a value in KB in **Target file size** (Pro), the app finds the highest quality (30–95) that fits that size. The quality value isn't used in this case. This isn't available for PNG.
 - **If the target size can't be reached** (Pro) sets what happens when a photo is still too large at quality 30:
@@ -106,12 +106,13 @@ Choose how to handle the information in photos, such as the date taken and the c
 
 | Option | Description |
 |---|---|
-| Keep all | Keeps all photo info |
+| Keep all | Keeps all Exif info in the photo |
 | Remove location only (default) | Removes only the location (GPS) data and keeps the rest |
 | Remove all | Doesn't save any photo info |
 
 - Whichever you choose, photos are rotated to the correct orientation when exported.
-- Photo info isn't saved when exporting to PNG or WebP (the same as Remove all).
+- Photo info can be kept only when exporting to JPEG. When exporting to PNG or WebP, no photo info is saved, including the date taken, whichever you choose (the same as Remove all).
+- Only Exif info is kept. Descriptions, ratings, and other info stored in other forms (XMP or IPTC) aren't kept.
 
 ### Watermark (Pro)
 
@@ -155,7 +156,7 @@ For photos without a date taken, the file's modified date is used.
 - The preview appears below the settings panel when you add photos. It shows the photo selected in the list (or the first photo) processed with the current settings, its estimated file size and how much smaller it is, and the size, format, and quality after export. The estimated size is the same as the size of the file exported with the same settings.
 - Click the image to view it at actual size (one image pixel per screen pixel), because differences in quality are hard to see in a reduced view.
 - Click the heading to collapse the preview and get more room for the settings.
-- You can try Pro features in the preview in the free version (the purchase options appear when you export).
+- In the free version, you can choose WebP (Pro) in **Output format** and check its look and size in the preview (the purchase options appear when you export). Other Pro features, such as the target file size and the text watermark, can't be tried in the preview in the free version.
 
 ### Export and results
 
