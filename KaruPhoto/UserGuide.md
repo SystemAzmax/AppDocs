@@ -111,7 +111,7 @@ Choose how to handle the information in photos, such as the date taken and the c
 | Remove all | Doesn't save any photo info |
 
 - Whichever you choose, photos are rotated to the correct orientation when exported.
-- Photo info can be kept only when exporting to JPEG. When exporting to PNG or WebP, no photo info is saved, including the date taken, whichever you choose (the same as Remove all).
+- Photo info can be kept only when the original photo is JPEG or HEIC and you export to JPEG. When the original is PNG or WebP, or when exporting to PNG or WebP, no photo info is saved, including the date taken, whichever you choose (the same as Remove all).
 - Only Exif info is kept. Descriptions, ratings, and other info stored in other forms (XMP or IPTC) aren't kept.
 
 ### Watermark (Pro)
