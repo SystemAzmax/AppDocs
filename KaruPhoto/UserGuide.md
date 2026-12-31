@@ -190,6 +190,11 @@ These buttons are at the bottom of the settings page:
 - **About this app**: The app version and other information
 - **License information**: The licenses of the software KaruPhoto uses
 - **User guide**: This user guide
+- **Release notes**: What changed in each version (opens in your web browser)
+- **More apps**: Other apps by the developer of KaruPhoto (opens in your web browser)
+- **Rate this app**: The ratings and reviews page in the Microsoft Store
+
+**Release notes**, **More apps**, and **Rate this app** are available in versions of KaruPhoto later than 1.1.1.
 
 ## 3. Free version and Pro
 
