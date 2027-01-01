@@ -73,10 +73,10 @@ SystemAzmax（以下「開発者」）は、Windows 用アプリ「手順書メ�
 
 ### ボタンで開くページ
 
-設定の画面の「アプリの情報」にある「使い方」を押すと、Web ブラウザーで GitHub のページを開きます。
-ボタンを押さないかぎり、本アプリがこのページを開くことはありません。
+設定の画面の「アプリの情報」にある「使い方」か、「記録する内容について」の画面にある「プライバシー ポリシーを開く」を押すと、Web ブラウザーで GitHub のページを開きます。
+ボタンを押さないかぎり、本アプリがこれらのページを開くことはありません。
 
-本アプリが、手順書や設定などの利用者の情報をこのページに渡すことはありません。
+本アプリが、手順書や設定などの利用者の情報をこれらのページに渡すことはありません。
 開いたページでの情報の取り扱いは、GitHub の方針に従います。
 
 ### Microsoft の製品が扱う情報
@@ -169,10 +169,10 @@ If a guide contains anything you do not want others to see, be careful where you
 
 ### Pages Opened from the App
 
-The "User guide" button under "App information" in Settings opens a page on GitHub in your web browser.
-The app never opens this page unless you select the button.
+The "User guide" button under "App information" in Settings, and "Open the privacy policy" on the "What StepsMaker records" screen, each open a page on GitHub in your web browser.
+The app never opens these pages unless you select one of these buttons.
 
-The app does not pass user information, such as your guides or settings, to this page.
+The app does not pass user information, such as your guides or settings, to these pages.
 Information on the page you open is handled in accordance with GitHub's policies.
 
 ### Information Handled by Microsoft Products

@@ -76,7 +76,7 @@ If you turn on **Include what you type in descriptions** in Settings, the conten
   - Apps that don't tell Windows what is in the box
   - When you press Enter right after typing, for example in an address bar (it is included in some cases)
 - **Regenerate description** brings back the description without what you typed.
-- Credit card numbers and PINs can't be told apart from ordinary text. Turn this off or pause recording before you type them.
+- Credit card numbers and PINs can't be told apart from ordinary text. Passwords that you made visible, for example with a "Show password" button, might not be recognized either. Turn this off or pause recording before you type them.
 
 ### Capture area
 
@@ -186,7 +186,7 @@ To buy it, select a feature marked with a lock, or select **StepsMaker Pro** fro
 Screenshots show everything that was on the screen. Check the image of every step before you export.
 
 - **Text you type** is not included in the descriptions by default, but it does appear in screenshots. If you recorded with **Include what you type in descriptions** turned on, check the descriptions too. Also look out for names, email addresses, and notifications.
-- **Password boxes** are blurred automatically, but they can't be found in some apps. Use **Blur** or **Mosaic** to hide any that were missed. Automatic blurs don't count toward the one blur per step in the free version.
+- **Password boxes** are blurred automatically, but they can't be found in some apps. Passwords that you made visible, for example with a "Show password" button, might also be missed. Use **Blur** or **Mosaic** to hide any that were missed. Automatic blurs don't count toward the one blur per step in the free version.
 - **The guide file (.stepsmk) still contains the original images.** Anyone who opens it can see what is under a blur or mosaic, and what you cropped out. Share an exported file instead. Exported files don't contain the hidden parts.
 - **The guide file (.stepsmk) also keeps the names of the buttons and windows you used,** even if you edit the descriptions. A window name can include things like the name of the file you had open.
 
