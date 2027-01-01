@@ -5,7 +5,7 @@
 ## 日本語
 
 制定日: 2026 年 12 月 23 日  
-改定日: 2026 年 12 月 25 日
+改定日: 2027 年 1 月 1 日
 
 SystemAzmax（以下「開発者」）は、Windows 用アプリ「手順書メーカー」（英語名: StepsMaker、以下「本アプリ」）における
 利用者の情報の取り扱いについて、次のとおり定めます。
@@ -71,6 +71,21 @@ SystemAzmax（以下「開発者」）は、Windows 用アプリ「手順書メ�
 本アプリが保存するファイルは、暗号化されません。
 ほかの人に見られて困る内容を含む手順書は、保存する場所と渡す相手に気を付けてください。
 
+### ボタンで開くページ
+
+設定の画面の「アプリの情報」にある次のボタンを押すと、Web ブラウザーや Microsoft Store アプリでページを開きます。
+ボタンを押さないかぎり、本アプリがこれらのページを開くことはありません。
+
+- 「使い方」「リリースノート」: GitHub のページ
+- 「ほかのアプリ」: 開発者の Web サイト（systemazmax.com）。表示の言語が日本語以外のときは、Microsoft Store の Web ページ
+- 「アプリを評価する」: Microsoft Store の評価とレビューの画面
+
+「リリースノート」「ほかのアプリ」「アプリを評価する」は、バージョン 1.1.0 より後にあります。
+
+本アプリが、手順書や設定などの利用者の情報をこれらのページに渡すことはありません。
+開いたページでの情報の取り扱いは、それぞれのサイトやサービスの方針に従います。
+開発者の Web サイトでは、Google アナリティクスなどのアクセス解析を使っています。
+
 ### Microsoft の製品が扱う情報
 
 「手順書メーカー Pro」の購入は、Microsoft Store で行われます。開発者が、支払いに使う情報を受け取ることはありません。
@@ -91,7 +106,7 @@ Windows や Microsoft Store など、Microsoft の製品やサービスが扱う
 ## English
 
 Effective date: December 23, 2026  
-Last updated: December 25, 2026
+Last updated: January 1, 2027
 
 This privacy policy describes how SystemAzmax (the "developer") handles user information
 in StepsMaker (Japanese name: 手順書メーカー; the "app"), an app for Windows.
@@ -158,6 +173,21 @@ What the app records is used only to create and export step-by-step guides.
 
 Files saved by the app are not encrypted.
 If a guide contains anything you do not want others to see, be careful where you save it and who you share it with.
+
+### Pages Opened from the App
+
+The following buttons under "App information" in Settings open a page in your web browser or the Microsoft Store app.
+The app never opens these pages unless you select a button.
+
+- "User guide" and "Release notes": pages on GitHub
+- "More apps": a Microsoft Store web page, or the developer's website (systemazmax.com) if the display language is Japanese
+- "Rate this app": the ratings and reviews page in the Microsoft Store
+
+"Release notes", "More apps", and "Rate this app" are available in versions later than 1.1.0.
+
+The app does not pass user information, such as your guides or settings, to these pages.
+Information on the pages you open is handled in accordance with the policies of each site or service.
+The developer's website uses analytics services such as Google Analytics.
 
 ### Information Handled by Microsoft Products
 
