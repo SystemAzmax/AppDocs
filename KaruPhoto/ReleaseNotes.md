@@ -4,6 +4,7 @@ English | [日本語](ReleaseNotes_ja.md)
 
 ## 1.2.0
 
+```text
 New features
 
 - Added "Release notes", "More apps", and "Rate this app" to the settings page.
@@ -22,13 +23,18 @@ Improvements
 - The window now opens at a size that fits your screen and its scaling.
 - If the app is already running, starting it again now brings its window to the front.
 - Size values are now limited to 30000 px and 1000%.
+```
 
 ## 1.1.1
 
+```text
 Improvements
 
 - If an unexpected error occurs while adding photos, exporting, or using the settings page, the app now shows a message instead of closing. The details are written to the log.
+```
 
 ## 0.1.0
 
+```text
 Initial release.
+```

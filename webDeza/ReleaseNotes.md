@@ -4,6 +4,7 @@ English | [日本語](ReleaseNotes_ja.md)
 
 ## 1.2.0
 
+```text
 New features
 
 - Added "Release notes", "More apps", and "Rate this app" to the Help menu.
@@ -19,13 +20,18 @@ Improvements
 - webDeza now explains why when an image is too large for WebP, or when a lossless WebP file doesn't fit the size limit.
 - Importing settings no longer uses network folders written in the file. To use one, choose it again when you select a folder.
 - When you use webDeza from AI apps (the MCP server), open images can now use up to 4 GB in total, including their edit history.
+```
 
 ## 1.1.0
 
+```text
 Improvements
 
 - Improved the safety of using webDeza from AI apps (the MCP server). When opening or saving images, paths must now start with a drive letter, such as "C:". Network share paths (paths that start with a server name) can no longer be used. To work with images in a shared folder, map it to a drive letter or copy the images to your PC first.
+```
 
 ## 1.0.0
 
+```text
 Initial release.
+```
