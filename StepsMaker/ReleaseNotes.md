@@ -2,6 +2,24 @@
 
 English | [日本語](ReleaseNotes_ja.md)
 
+## 1.2.0
+
+```text
+New features
+
+- You can now view the release notes, see the developer's other apps, and rate the app from "App information" in Settings.
+
+Improvements
+
+- Even when "Include what you type in descriptions" is on, the contents of a box are no longer added if its name shows that it is for a password or PIN.
+- The app now checks guide files more carefully and doesn't open files with invalid contents.
+
+Fixes
+
+- Fixed an issue where passwords made visible, for example with a "Show password" button, could lose their blur or be added to the descriptions. Some might still be missed, so check the images and descriptions before you share a guide.
+- Fixed an issue where password boxes might not be blurred if the app couldn't check one of the other windows on the screen.
+```
+
 ## 1.1.0
 
 ```text

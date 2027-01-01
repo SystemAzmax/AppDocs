@@ -71,12 +71,13 @@ If you turn on **Include what you type in descriptions** in Settings, the conten
 
 - In the following cases, the contents are not included, and the description looks like *Type text in the "Name" box.*
   - Password boxes and read-only boxes
+  - Boxes whose names contain words such as "password" or "PIN" (version 1.2.0 and later)
   - Places that aren't single-line text boxes, such as the body of a Word document or an Excel cell
   - Contents with line breaks, or longer than 100 characters
   - Apps that don't tell Windows what is in the box
   - When you press Enter right after typing, for example in an address bar (it is included in some cases)
 - **Regenerate description** brings back the description without what you typed.
-- Credit card numbers and PINs can't be told apart from ordinary text. Passwords that you made visible, for example with a "Show password" button, might not be recognized either. Turn this off or pause recording before you type them.
+- Credit card numbers can't be told apart from ordinary text. PINs, and passwords that you made visible, for example with a "Show password" button, might not be recognized either. Turn this off or pause recording before you type them.
 
 ### Capture area
 
@@ -167,6 +168,9 @@ This section is at the end of Settings.
 | **About this app** | Shows the app version and other details |
 | **License information** | Shows the licenses of the software this app uses |
 | **User guide** | Opens this page in your web browser |
+| **Release notes** | Shows what changed in each version in your web browser (version 1.2.0 and later) |
+| **More apps** | Shows other apps by this app's developer in your web browser (version 1.2.0 and later) |
+| **Rate this app** | Opens the ratings and reviews page in the Microsoft Store (version 1.2.0 and later) |
 
 ### StepsMaker Pro
 
