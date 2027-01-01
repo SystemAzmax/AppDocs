@@ -66,7 +66,8 @@ Click the ⓘ next to an item in the settings panel, or point to it, to see a de
 - JPEG, PNG, WebP, and HEIC are supported. Other files are not added, even when you add a folder.
 - When you add a folder with **Include subfolders** on, photos in the folders inside it are added too.
 - If you add the same photo twice, it appears in the list only once.
-- You can't add photos while an export is running.
+- While the app looks for photos to add, "Looking for photos…" appears in the bottom bar. Click **Cancel** to stop (no photos are added).
+- You can't add other photos while the app is looking for photos or an export is running.
 
 ### Presets
 
@@ -86,14 +87,14 @@ Save frequently used settings with a name, and apply them just by choosing them.
 
 ### Size
 
-- In **Resize by**, choose Don't resize, Long edge, Short edge, Width, Height, or Percentage (%), and enter px or % in **Value**. The aspect ratio is kept.
+- In **Resize by**, choose Don't resize, Long edge, Short edge, Width, Height, or Percentage (%), and enter px (1 to 30000) or % (1 to 1000) in **Value**. The aspect ratio is kept.
 - With **Don't enlarge smaller images** on (the default), photos smaller than the value are exported at their original size.
 
 ### Format and quality
 
 - In **Output format**, choose Same as original, JPEG, PNG, or WebP (Pro). With Same as original, HEIC photos are exported as JPEG. In the free version, WebP photos are also exported as JPEG.
 - **Quality** ranges from 1 to 100 (JPEG and WebP; the default is 85). Lower values make smaller files that look rougher.
-- When you enter a value in KB in **Target file size** (Pro), the app finds the highest quality (30–95) that fits that size. The quality value isn't used in this case. This isn't available for PNG.
+- When you enter a value in KB in **Target file size** (Pro), the app finds the highest quality (30–95) that fits that size. The quality value isn't used in this case. This isn't available for PNG. If a value remains after Pro expires, clear it with **Don't use a target file size** below the box.
 - **If the target size can't be reached** (Pro) sets what happens when a photo is still too large at quality 30:
   - Save at the lowest quality (with a warning)
   - Reduce the resolution by 10% and retry (up to 5 times)
@@ -160,7 +161,8 @@ For photos without a date taken, the file's modified date is used.
 
 ### Export and results
 
-- When you click **Start export**, the progress appears in the bottom bar. **Cancel** stops the export (photos already exported are kept).
+- When you click **Start export**, the app first reads the photo information and then exports the photos. The progress appears in the bottom bar. **Cancel** stops the export (photos already exported are kept).
+- If you close the window during an export, the app asks whether to stop exporting and close.
 - When the export finishes, each photo is listed with its original size → exported size (how much smaller) and its status: Done, Warning, Failed, or Skipped. Failures and warnings include the reason and are listed first.
 - The total reduction and the number of photos in each status are also shown.
 
@@ -171,7 +173,7 @@ For photos without a date taken, the file's modified date is used.
 | `Ctrl+O` | Add photos |
 | `Ctrl+Shift+O` | Add folder |
 | `Ctrl+Enter` | Start export |
-| `Esc` | Cancel the export |
+| `Esc` | Cancel looking for photos or the export |
 
 You can move to every button and setting with the `Tab` key.
 
@@ -195,7 +197,7 @@ These buttons are at the bottom of the settings page:
 - **More apps**: Other apps by the developer of KaruPhoto (opens in your web browser)
 - **Rate this app**: The ratings and reviews page in the Microsoft Store
 
-**Release notes**, **More apps**, and **Rate this app** are available in versions of KaruPhoto later than 1.1.1.
+**Release notes**, **More apps**, and **Rate this app** are available in KaruPhoto 1.2.0 and later.
 
 ## 3. Free version and Pro
 
@@ -238,7 +240,7 @@ Purchases are tied to your Microsoft account, so you can use Pro on other PCs wh
 
 To open HEIC photos, you need "HEIF Image Extension" and "HEVC Video Extensions" from the Microsoft Store.
 If they aren't installed, a message appears at the top of the window when you add HEIC photos. Use the links in the message to open the Store pages of the two extensions and install them.
-After installing them, restart KaruPhoto.
+After installing them, return to the KaruPhoto window. The message disappears and HEIC photos can be opened. If the message stays, restart KaruPhoto. If the thumbnails in the list stay empty, add the photos again.
 
 ### "Not exported because it would overwrite the original file" appears
 
@@ -253,6 +255,25 @@ The photo was still larger than the target file size at quality 30. Make the siz
 - Check that you're signed in to the Microsoft Store with the Microsoft account you used for the purchase.
 - Opening the settings page again reloads the status. If it doesn't change, restart KaruPhoto.
 - A 1-month pass expires 30 days after purchase. You can check the expiration in KaruPhoto Pro on the settings page.
+
+### "Purchase not completed" appears
+
+Check that you're connected to the internet and signed in to your Microsoft account in the Microsoft Store app, and then try again.
+
+### "Couldn't check your Pro status with the Microsoft Store" appears
+
+This appears when the app can't connect to the Microsoft Store and can't tell whether you have Pro. Check your internet connection, and try again later.
+If you change the settings so they don't use Pro features, you can export right away.
+
+### "Couldn't read your previous settings" appears
+
+The app started with the default settings, for example because another app was using the settings file. To protect your original settings and presets, changes you make during this time aren't saved.
+Restarting KaruPhoto may bring your settings back.
+
+### "Couldn't save your settings" appears
+
+Your changes to settings and presets haven't been saved, for example because there isn't enough disk space. They will be lost if you close the app now.
+Check the disk space, and then change any setting. The app tries to save again.
 
 ### I can't find the exported photos
 

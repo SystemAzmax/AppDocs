@@ -141,6 +141,7 @@ Open it with Export on the toolbar or **File** > **Export…** (`Ctrl+E`). It ex
 
 - Information such as the date taken and location (metadata) is not written to exported files.
 - With **Lossless** on, WebP keeps the image quality exactly (the file gets larger). The quality is not used then, and a size limit doesn't change the file size.
+- WebP can only save images up to 16383 pixels in width and height.
 - AVIF takes longer than other formats to calculate the file size and to export. With **Speed** set to **High compression**, the file gets even smaller, but a 12-megapixel photo takes about 30 seconds (a few minutes with a size limit).
 - The export settings are used again the next time you open the export dialog.
 
@@ -156,7 +157,7 @@ Choose **Batch** > **Batch Convert Format…**, **Batch Resize…**, or **Batch 
 
 | Item | Description |
 | --- | --- |
-| **Files** | The list of files to process. Add files with **Add Files…** or **Add Folder…**, or drop files and folders from File Explorer. The same file is listed only once, and unsupported files are skipped. **Remove** removes the selected files from the list, and **Remove All** clears the list (the files are not deleted) |
+| **Files** | The list of files to process. Add files with **Add Files…** or **Add Folder…**, or drop files and folders from File Explorer. "Looking for images…" appears while webDeza looks in a folder. The same file is listed only once, and unsupported files are skipped. **Remove** removes the selected files from the list, and **Remove All** clears the list (the files are not deleted) |
 | **Include subfolders** | When this is on, adding a folder also adds the images in its subfolders. Images in subfolders are saved in folders with the same structure in the output folder |
 | **Resize** | Choose a method and enter a value. Every method keeps the aspect ratio |
 | **Method** | **Fit within width × height** / **Long edge** (the length of the longer side) / **Percentage** / **Width** / **Height**. Values are 1 to 30000 px, and percentages are 1 to 1000% |
@@ -196,7 +197,7 @@ With **File** > **Settings**, you can reset settings to their defaults, or expor
 | --- | --- |
 | **Reset to Defaults…** | Select the settings to reset (**Window position and size**, **Output folder and Open folder**, **Export settings**, **Selection aspect ratio and Magic Wand**, **Export presets**, **Filter presets**, **Batch processing settings**, **New image settings**, **Text settings**) and click **Reset**. Only the selected settings return to the state of the first start. Resetting presets deletes all of them. Resetting the batch processing settings turns off resizing and rotating. Resetting the new image settings sets 1920 × 1080 and a white background. Resetting the text settings sets Yu Gothic, 64 pixels, black, and no decoration |
 | **Export Settings…** | Writes the output folder and the Open folder, the export settings, the selection aspect ratio and the Magic Wand settings, both kinds of presets, the batch processing settings, the new image settings, and the text settings to a file (.json). The window position and size, the display language, and the theme are not written |
-| **Import Settings…** | Choose an exported file, select the settings to import, and click **Import**. Settings you do not select stay as they are. Presets are added to the current ones, and presets with the same name are overwritten |
+| **Import Settings…** | Choose an exported file, select the settings to import, and click **Import**. Settings you do not select stay as they are. Presets are added to the current ones, and presets with the same name are overwritten. Network folders (locations that start with a server name) are not imported, and the current folders are kept |
 
 The display language and the theme do not change when you reset or import settings.
 
@@ -204,7 +205,7 @@ The display language and the theme do not change when you reset or import settin
 
 webDeza first shows its screens in dark colors (**Dark**), so that the colors of your images are easy to see.
 
-- To change the theme, choose **View** > **Theme** > **Dark**, **Light**, or **Use Windows Setting**. The theme changes right away.
+- To change the theme, choose **View** > **Theme** > **Use Windows Setting**, **Light**, or **Dark**. The theme changes right away.
 - **Use Windows Setting** follows the Windows setting (**Personalization** > **Colors** > **Choose your app mode**).
 - The gray area where images are placed (the workspace) stays the same gray in any theme. Message boxes are always shown in light colors.
 - In the Japanese screens, the menu is shown as **表示** > **テーマ**.
@@ -213,8 +214,9 @@ webDeza first shows its screens in dark colors (**Dark**), so that the colors of
 
 webDeza shows its screens in English or Japanese.
 
-- The first time, webDeza starts in Japanese if the Windows display language is Japanese, and in English otherwise.
-- To change the language, choose **View** > **Language** > **English** or **日本語**. The language changes the next time you start webDeza.
+- At first, webDeza is shown in Japanese if the Windows display language is Japanese, and in English otherwise.
+- To change the language, choose **View** > **Language** > **Use Windows Setting**, **日本語**, or **English**. The language changes the next time you start webDeza.
+- **Use Windows Setting** is available in webDeza 1.2.0 and later.
 - In the Japanese screens, the menu is shown as **表示** > **言語 (Language)**.
 
 ### App Information
@@ -231,7 +233,7 @@ Open these from the **Help** menu.
 | **Rate this app** | Opens the ratings and reviews page in the Microsoft Store |
 | **Purchase…** | Appears only during the trial and after the trial ends. Opens the Microsoft Store purchase screen (see [3. Trial and Purchase](#3-trial-and-purchase)) |
 
-**Release notes**, **More apps**, and **Rate this app** are available in versions of webDeza later than 1.1.0.
+**Release notes**, **More apps**, and **Rate this app** are available in webDeza 1.2.0 and later.
 
 ## 3. Trial and Purchase
 
@@ -304,7 +306,7 @@ To check the registration, run `claude mcp list` (`webdeza` shows Connected).
 | `list_formats` | Lists the formats that can be opened and exported, and the options for each format (such as JPEG quality) |
 | `list_filters` | Lists the filters and their values (type, range, and default) |
 | `list_fonts` | Lists the fonts that `draw_text` can use (the fonts installed on this PC) |
-| `open_image` | Opens an image file (up to 50 at a time) |
+| `open_image` | Opens an image file (up to 50 at a time; open images can use up to 4 GB in total, including their edit history) |
 | `list_images` | Lists the open images |
 | `view_image` | Lets the AI look at the current image (or an area of it) |
 | `close_image` | Closes an image |
@@ -388,11 +390,13 @@ If "Could not use the clipboard." appears, another app is using the clipboard. W
 ### The File Is Larger Than the Size Limit
 
 If the file doesn't fit even at the lowest quality, webDeza exports it at the lowest quality and shows "The file exceeds the limit … even at the lowest quality …".
+While **Lossless** is on for WebP, lowering the quality doesn't make the file smaller. Turn it off, and webDeza looks for a quality that fits the limit.
 Make the image smaller (**Image** > **Image Size…**) or crop it before exporting.
 
 ### "Could not read the settings file, so webDeza started with the default settings." Appears
 
-The settings file was damaged. Set the output folder, the display language, and other settings again.
+The settings file was damaged, or another app was using it. Set the output folder, the display language, and other settings again.
+A copy of the original file is kept as `settings.broken.json` in the same folder as the settings file `settings.json` (with a number, such as `settings.broken.1.json`, if an earlier copy exists). For the location of the folder, see [I Want to See the Details of an Error](#i-want-to-see-the-details-of-an-error).
 
 ### "Could not import the settings." Appears
 
