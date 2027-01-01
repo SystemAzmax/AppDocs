@@ -73,18 +73,11 @@ SystemAzmax（以下「開発者」）は、Windows 用アプリ「手順書メ�
 
 ### ボタンで開くページ
 
-設定の画面の「アプリの情報」にある次のボタンを押すと、Web ブラウザーや Microsoft Store アプリでページを開きます。
-ボタンを押さないかぎり、本アプリがこれらのページを開くことはありません。
+設定の画面の「アプリの情報」にある「使い方」を押すと、Web ブラウザーで GitHub のページを開きます。
+ボタンを押さないかぎり、本アプリがこのページを開くことはありません。
 
-- 「使い方」「リリースノート」: GitHub のページ
-- 「ほかのアプリ」: 開発者の Web サイト（systemazmax.com）。表示の言語が日本語以外のときは、Microsoft Store の Web ページ
-- 「アプリを評価する」: Microsoft Store の評価とレビューの画面
-
-「リリースノート」「ほかのアプリ」「アプリを評価する」は、バージョン 1.1.0 より後にあります。
-
-本アプリが、手順書や設定などの利用者の情報をこれらのページに渡すことはありません。
-開いたページでの情報の取り扱いは、それぞれのサイトやサービスの方針に従います。
-開発者の Web サイトでは、Google アナリティクスなどのアクセス解析を使っています。
+本アプリが、手順書や設定などの利用者の情報をこのページに渡すことはありません。
+開いたページでの情報の取り扱いは、GitHub の方針に従います。
 
 ### Microsoft の製品が扱う情報
 
@@ -176,18 +169,11 @@ If a guide contains anything you do not want others to see, be careful where you
 
 ### Pages Opened from the App
 
-The following buttons under "App information" in Settings open a page in your web browser or the Microsoft Store app.
-The app never opens these pages unless you select a button.
+The "User guide" button under "App information" in Settings opens a page on GitHub in your web browser.
+The app never opens this page unless you select the button.
 
-- "User guide" and "Release notes": pages on GitHub
-- "More apps": a Microsoft Store web page, or the developer's website (systemazmax.com) if the display language is Japanese
-- "Rate this app": the ratings and reviews page in the Microsoft Store
-
-"Release notes", "More apps", and "Rate this app" are available in versions later than 1.1.0.
-
-The app does not pass user information, such as your guides or settings, to these pages.
-Information on the pages you open is handled in accordance with the policies of each site or service.
-The developer's website uses analytics services such as Google Analytics.
+The app does not pass user information, such as your guides or settings, to this page.
+Information on the page you open is handled in accordance with GitHub's policies.
 
 ### Information Handled by Microsoft Products
 

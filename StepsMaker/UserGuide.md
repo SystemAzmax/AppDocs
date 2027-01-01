@@ -167,11 +167,6 @@ This section is at the end of Settings.
 | **About this app** | Shows the app version and other details |
 | **License information** | Shows the licenses of the software this app uses |
 | **User guide** | Opens this page in your web browser |
-| **Release notes** | Shows what changed in each version in your web browser |
-| **More apps** | Shows other apps by this app's developer in your web browser |
-| **Rate this app** | Opens the ratings and reviews page in the Microsoft Store |
-
-**Release notes**, **More apps**, and **Rate this app** are available in versions of StepsMaker later than 1.1.0.
 
 ### StepsMaker Pro
 
